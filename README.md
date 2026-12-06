@@ -13,16 +13,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img alt="Career as a git log. 2023 to now: IT Analyst at TCS, GenAI chat platform on decision trees, NLP support assistant, Neo4j SOP knowledge merger PoC in 2 days, own deploy pipeline after Jenkins kept failing. 2021: System Engineer at TCS, UI libraries and multi-step forms engine. 2019: Assistant System Engineer at TCS. National rank 129 in TCS CodeVita, 300+ DSA problems solved, 7 years shipping to production." src="assets/career-light.svg" width="100%">
+  <img alt="Career as a git log. 2023 to now: IT Analyst at TCS, GenAI chat platform on decision trees, NLP support assistant, Neo4j SOP knowledge merger PoC in 2 days, own deploy pipeline after Jenkins kept failing. 2021: System Engineer at TCS, UI libraries and multi-step forms engine. 2019: Assistant System Engineer at TCS." src="assets/career-light.svg" width="100%">
 </picture>
-
-### `ls ~/side-projects`
-
-| project | what it does |
-|---|---|
-| **Music Producer Portfolio** · [live ↗](https://subhasishmusic.com/) | Next.js site pulling live YouTube + Spotify data |
-| **KEY BLOCKER** · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/mpicjlfceecpdhjignmoaipcgpdaoogl) | Privacy-first site blocker with cross-device sync |
-| **Web Annotator Tool** · [code ↗](https://github.com/IndranilBhattacharya/Web-Annotator-Tool) | Custom web annotation tool · React, Vite, shadcn/ui |
 
 ### `cat stack.txt`
 
